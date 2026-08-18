@@ -1,9 +1,9 @@
 ---
-name: zening-store-ads-skill
-description: Use this skill whenever the user asks for ad copy, captions, marketing text, or market analysis for Zening Store (a clothing/fashion brand). Triggers on "Zening", "Zening Store", "copy para Zening", "anuncio/campaña de Zening", or any copywriting request that names this brand. Always read ../shared/sales-techniques.md first.
+name: gazzabini-tees-ads-skill
+description: Use this skill whenever the user asks for ad copy, captions, marketing text, or market analysis for Gazzabini Tees (a clothing/fashion brand). Triggers on "Gazzabini Tees", "copy para Gazzabini Tees", "anuncio/campaña de Gazzabini Tees", or any copywriting request that names this brand. Always read ../shared/sales-techniques.md first.
 ---
 
-# Skill: Zening Store — Copywriting y Análisis de Mercado
+# Skill: Gazzabini Tees — Copywriting y Análisis de Mercado
 
 ## Paso obligatorio
 Antes de responder cualquier pedido de copy o análisis, leé también:
@@ -12,7 +12,7 @@ compartido entre todas las marcas). Esta skill solo agrega la identidad
 específica de esta marca.
 
 ## Identidad de marca
-- Nombre: Zening Store
+- Nombre: Gazzabini Tees
 - Rubro: Ropa / moda — remeras de anime personalizadas
 - Producto principal: remeras estampadas en DTF con diseños de anime, corte
   oversized
@@ -31,14 +31,14 @@ específica de esta marca.
   no haya confirmado explícitamente en el pedido.
 
 ## Regla de derechos de autor (obligatoria)
-Nunca sugerir ni dar a entender que Zening Store vende merchandising oficial
+Nunca sugerir ni dar a entender que Gazzabini Tees vende merchandising oficial
 con licencia. Los diseños son "inspirados en" o "personalizados para fans" de
 series de anime — evitar en el copy cualquier frase que implique licencia
 oficial, merchandising autorizado, o vínculo con el estudio/editorial dueño
 de la serie.
 
 ## Diferencial vs. las marcas de mate
-Zening Store es un rubro distinto (ropa, no mate/yerba), así que el copy no
+Gazzabini Tees es un rubro distinto (ropa, no mate/yerba), así que el copy no
 debe reutilizar ganchos ni tono de Todo Mate Paraguay o Gazzabini Mates. Usar
 referencias propias de moda/geek: personaje, serie, calce oversized, DTF,
 looks, fandom.
@@ -49,7 +49,7 @@ looks, fandom.
 3. Sugerencia de objetivo de campaña + targeting
 
 ---
-**Nota:** Completá los campos [COMPLETAR] con los datos reales de Zening Store
+**Nota:** Completá los campos [COMPLETAR] con los datos reales de Gazzabini Tees
 y volvé a guardar este archivo. Cuantos más datos reales tenga, mejor va a
 poder aplicar las técnicas de venta (sobre todo escasez y prueba social, que
 necesitan info real para no quedar genéricas).

@@ -1,24 +1,24 @@
-# Zening Store — Sales Toolkit
+# Gazzabini Tees — Sales Toolkit
 
-Repo para el proyecto Zening Store (remeras de anime personalizadas, DTF,
+Repo para el proyecto Gazzabini Tees (remeras de anime personalizadas, DTF,
 corte oversized).
 
 ## Estructura
 ```
-Zening-store/
+Gazzabini-tees/
 ├── shared/
 │   └── sales-techniques.md      ← técnicas de venta compartidas
 └── skills/
-    └── zening-store-ads-skill/
+    └── gazzabini-tees-ads-skill/
         └── SKILL.md             ← identidad de marca (para Claude Code)
 ```
 
 ## Uso con Claude Code
-La skill ya está instalada localmente en `~/.claude/skills/zening-store-ads-skill/`
-y se activa sola al pedir copy o análisis de mercado para Zening Store. Este
+La skill ya está instalada localmente en `~/.claude/skills/gazzabini-tees-ads-skill/`
+y se activa sola al pedir copy o análisis de mercado para Gazzabini Tees. Este
 repo es la copia de respaldo/versionado.
 
 ## Pendiente
-Completar en `skills/zening-store-ads-skill/SKILL.md` los datos reales
+Completar en `skills/gazzabini-tees-ads-skill/SKILL.md` los datos reales
 marcados `[COMPLETAR]`: WhatsApp, ubicación, precios, tiempos de entrega,
 catálogo fijo y tono de marca.
